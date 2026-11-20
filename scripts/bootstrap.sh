@@ -28,6 +28,7 @@ INSTALLERS=(
   "packages/pen/install.sh"
   "packages/fff-mcp/install.sh"
   "packages/claude/install.sh"
+  "packages/antigravity/install.sh"
 
   # Final system integration and cleanup.
   "scripts/config/install-hyprland-overrides.sh"
