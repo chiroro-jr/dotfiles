@@ -1,5 +1,5 @@
 [tools]
-agy = "latest"
+agy = { version = "latest", minimum_release_age = "0s" }
 android-cli = { version = "latest", bin = "android", platforms = { linux-x64 = { checksum_url = "https://dl.google.com/android/cli/{{ version }}/linux_x86_64/android.sha256", url = "https://dl.google.com/android/cli/{{ version }}/linux_x86_64/android" }, macos-arm64 = { checksum_url = "https://dl.google.com/android/cli/{{ version }}/darwin_arm64/android.sha256", url = "https://dl.google.com/android/cli/{{ version }}/darwin_arm64/android" }, macos-x64 = { checksum_url = "https://dl.google.com/android/cli/{{ version }}/darwin_x86_64/android.sha256", url = "https://dl.google.com/android/cli/{{ version }}/darwin_x86_64/android" }, windows-arm64 = { bin = "android.exe", checksum_url = "https://dl.google.com/android/cli/{{ version }}/windows_x86_64/android.exe.sha256", url = "https://dl.google.com/android/cli/{{ version }}/windows_x86_64/android.exe" }, windows-x64 = { bin = "android.exe", checksum_url = "https://dl.google.com/android/cli/{{ version }}/windows_x86_64/android.exe.sha256", url = "https://dl.google.com/android/cli/{{ version }}/windows_x86_64/android.exe" } }, version_date_expr = '[[versions[0], replace(trim(split(split(body, "Date: ")[1], "\n")[0]), "UTC", "GMT")]]', version_date_url = "https://dl.google.com/android/cli/latest/debian/dists/stable/Release", version_list_url = "https://dl.google.com/android/cli/latest/debian/dists/stable/main/binary-amd64/Packages", version_regex = '(?m)^Version: (\S+)$' }
 biome = "latest"
 bun = "latest"
@@ -17,6 +17,7 @@ maven = "latest"
 ninja = "latest"
 node = { version = "latest", minimum_release_age = "0s", lazy = true }
 "npm:@dokploy/cli" = "latest"
+"npm:@moonshot-ai/kimi-code" = { version = "latest", minimum_release_age = "0s", lazy = true, lazy_bins = ["kimi"], auto_update = "4h" }
 php = "8.4"
 pnpm = "latest"
 ruby = "latest"
