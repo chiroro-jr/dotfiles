@@ -54,8 +54,7 @@ Apply all Stow-managed configuration:
 
 Stow links the selected application configs into `$HOME` without folding whole
 runtime directories such as `~/.config/zed` into the repository.
-Agent skills are the exception: Codex skips `SKILL.md` file symlinks, so the
-installer folds each Stow-managed skill directory into a directory symlink.
+Agent instructions and skills are managed in `~/hq` (`~/hq/scripts/link.sh`).
 VS Code and VSCodium extension manifests live beside their package installers;
 the installers restore the latest available version of each listed extension.
 Claude Code settings in `config/claude/settings.json` are merged into

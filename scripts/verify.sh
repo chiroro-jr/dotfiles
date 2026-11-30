@@ -106,7 +106,7 @@ check_layout() {
 
   local stow_package
   for stow_package in \
-    agents fish git gram mise vscode vscodium worktrunk zed; do
+    fish git gram mise vscode vscodium worktrunk zed; do
     if [ ! -d "$ROOT/stow/$stow_package" ]; then
       fail "Missing Stow package: stow/$stow_package"
     fi
