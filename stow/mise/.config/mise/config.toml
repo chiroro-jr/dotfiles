@@ -10,6 +10,7 @@ dotnet = "8"
 elixir = "latest"
 erlang = "latest"
 firebase = "latest"
+"github:laravel/cli-releases" = { version = "latest", minimum_release_age = "0s" }
 gleam = "latest"
 go = "latest"
 java = "25"
