@@ -17,6 +17,7 @@ go = "latest"
 "http:kiro-cli" = { version = "3.8.2", platforms_linux_x64_url = "https://prod.download.cli.kiro.dev/stable/{{version}}/kirocli-x86_64-linux.tar.gz", platforms_linux_arm64_url = "https://prod.download.cli.kiro.dev/stable/{{version}}/kirocli-aarch64-linux.tar.gz", version_list_url = "https://prod.download.cli.kiro.dev/stable/latest/manifest.json", version_json_path = ".version" }
 java = "25"
 maven = "latest"
+mr-boxington = "latest"
 ninja = "latest"
 node = { version = "latest", minimum_release_age = "0s", lazy = true }
 "npm:@dokploy/cli" = "latest"
@@ -25,6 +26,8 @@ php = "8.4"
 pnpm = "latest"
 ruby = "latest"
 ruff = "latest"
+# Builds go through Mr. Boxington: one shared cache with a disk budget, no per-project target/.
+rust = { version = "stable", mr_boxington = true }
 tflint = "0.64.0"
 uv = "latest"
 viteplus = "latest"

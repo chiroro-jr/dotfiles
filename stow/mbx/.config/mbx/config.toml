@@ -1,0 +1,14 @@
+# Mr. Boxington (mbx): the shared Rust build cache that Cargo runs through,
+# via mise's rust tool option mr_boxington. Settings: https://mr-boxington.jdx.dev/configuration
+
+[gc]
+# One budget for everything mbx stores: the action store, managed target
+# directories, incremental state, and generated sources.
+max_total_size = "30GiB"
+# Rust stable updates often, and a new compiler can't reuse an old one's work.
+rustc_max_age = "30d"
+
+[target]
+# Agent and scratch worktrees are rebuilt from the shared store cheaply, so
+# their target directories go first when over budget.
+evict_first = ["~/.worktrees"]
