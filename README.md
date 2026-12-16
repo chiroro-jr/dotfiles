@@ -61,6 +61,8 @@ Claude Code settings in `config/claude/settings.json` are merged into
 `~/.claude/settings.json` by `packages/claude/install.sh`, which also installs
 the listed plugins and registers the fff and Pencil MCP servers. Keys not in
 the shared file, such as `autoMode`, stay local to the machine.
+`packages/modern-web-guidance/install.sh` installs only the CLI. Its agent
+skill is a separate step: run `modern-web-guidance install` once per machine.
 
 ## Safe verification
 

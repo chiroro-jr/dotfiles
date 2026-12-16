@@ -21,7 +21,7 @@ mr-boxington = "latest"
 ninja = "latest"
 node = { version = "latest", minimum_release_age = "0s", lazy = true }
 "npm:@dokploy/cli" = "latest"
-"npm:@moonshot-ai/kimi-code" = { version = "latest", minimum_release_age = "0s", lazy = true, lazy_bins = ["kimi"], auto_update = "4h" }
+"npm:modern-web-guidance" = { version = "latest", minimum_release_age = "0s", auto_update = "4h" }
 php = "8.4"
 pnpm = "latest"
 ruby = "latest"
